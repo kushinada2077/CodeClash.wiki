@@ -97,4 +97,4 @@
 さらに、ロビーからの退室ロジックなども自然に分離可能になりました。FEはページのアンマウント時に退室イベントを呼び出すだけで済み、BE側のロジックもシンプルになります。このように、FEとBE間の関心事を明確に分離することで、よりクリーンで拡張性の高いアーキテクチャを実現することができました。
 
 ---
-*本稿は、筆者が作成した[韓国語の原文](https://github.com/boostcampwm2023/web06-CodeClash/wiki/%ED%8E%98%EC%9D%B4%E7%A7%80-%EB%A7%88%EC%9A%B4%ED%8A%B8,-%EC%96%B8%EB%A7%88%EC%9A%B4%ED%8A%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)を、日本語で翻訳・再構成したものです。*
+*本稿は、筆者が作成した[韓国語の原文](https://github.com/boostcampwm2023/web06-CodeClash/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A7%88%EC%9A%B4%ED%8A%B8,-%EC%96%B8%EB%A7%88%EC%9A%B4%ED%8A%B8%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)を、日本語で翻訳・再構成したものです。*
