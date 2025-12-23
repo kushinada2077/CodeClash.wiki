@@ -72,12 +72,12 @@
   @SubscribeMessage('create_room')
   createRoom(@ConnectedSocket() client: Socket, @MessageBody() data) {
     // ...ルーム作成ロジック...
-    const roomInfo = this.roomsService.createRoom(client, data.roomName, data.capacity);
+    const roomId = this.roomsService.createRoom(client, data.roomName, data.capacity);
     
     // O: データ送信は行わず、成功ステータスと基本的な情報のみを返す
     client.emit('create_room', {
       status: 'success',
-      ...roomInfo,
+      roomId,
     });
   }
 
